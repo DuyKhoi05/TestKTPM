@@ -1,14 +1,17 @@
 package com.mycompany.nhom09.lop01;
 
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.BeforeClass;
 
 /**
  *
  * @author dangd
  */
 public class SeleniumClassTestNG {
-    
+    @BeforeClass
+    public void launchBrowser(){
+        WebDriver driver = new ChromeDriver();
+        driver.get("https://elearning.vlu.edu.vn/course/view.php?id=10307");
+    }
 }
